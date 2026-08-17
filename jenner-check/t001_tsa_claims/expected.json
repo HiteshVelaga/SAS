@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T09:28:40Z",
+  "_captured_run_id": "r_2d25ab71489f41608a2df344c389ef84",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote tsa.claims (20 rows, 14 columns).",
+    "NOTE: 1 duplicate observations were deleted.",
+    "NOTE: Wrote tsa.claims_noDups (19 rows, 14 columns).",
+    "NOTE: Wrote tsa.claims_cleaned (19 rows, 14 columns).",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

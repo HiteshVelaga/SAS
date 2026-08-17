@@ -1,0 +1,189 @@
+
+  Obs   Claim_Number  Airport_Code         Airport_Name                               Claim_Type       Claim_Site        Item_Category              Disposition  State       StateName        County           City  Date_Received  Incident_Date  Close_Amount
+-----  -------------  ------------  -------------------  ---------------------------------------  ---------------  -------------------  -----------------------  -----  --------------  ------------  -------------  -------------  -------------  ------------
+    1  2002010900105  LGA           LaGuardia            Passanger Property Loss                  Checked Baggage  Bags                 Approve in Full          NY     New York        Queens        New York          10/09/2002     09/11/2002            50
+    2  2002011100064  MCO           Orlando Intl         Property Damage                          Checked Baggage  -                    Deny                     FL     Florida         Orange        Orlando           11/01/2002     10/29/2002        150.75
+    3  2002011200233  ATL           Hartsfield-Jackson   Passanger Property Loss/Personal Injury  Checkpoint       Electronics          Settle                   GA     Georgia         Fulton        Atlanta           12/01/2002     11/15/2002           220
+    4  2003020500011  LAX           Los Angeles Intl     Passanger Property Loss                  Checked Baggage  Jewelry and Watches  Approve in Full          CA     California      Los Angeles   Los Angeles       05/02/2003     04/28/2003        999.99
+    5  2003030100077  ORD           Chicago O'Hare       Property Damage/Personal Injury          Checkpoint       -                    Deny                     IL     Illinois        Cook          Chicago           01/03/2003              .             0
+    6  2004040100019  SFO           San Francisco Intl   Passanger Property Loss                  Checked Baggage  Computer             losed :Contractor Claim  CA     California      San Mateo     San Francisco     10/04/2004     03/20/2004           450
+    7  2005050600044  JFK           John F Kennedy Intl  Passanger Property Loss                  Motor Vehicle    -                    Closed :Canceled         NY     New York        Queens        New York          06/05/2005     05/30/2005          75.5
+    8  2006060700055  BOS           Logan Intl           Property Damage                          Checked Baggage  Bags                 Approve in Full          MA     Massachusetts   Suffolk       Boston            07/06/2006     06/25/2006             .
+    9  2007070800066  DFW           Dallas Fort Worth    -                                        -                -                    Deny                     TX     Texas           Tarrant       Dallas            08/07/2007     07/29/2007             .
+   10  2008080900077  DEN           Denver Intl          Passanger Property Injur                 Checked Baggage  Electronics          Settle                   CO     Colorado        Denver        Denver            09/08/2008     08/22/2008           320
+   11  2009091000088  SEA           Seattle-Tacoma       Property Damage                          Checkpoint       Bags                 Approve in Full          WA     Washington      King          Seattle           10/09/2009     09/18/2009            60
+   12  2010101100099  PHX           Phoenix Sky Harbor   Passanger Property Loss                  Checked Baggage  Clothing             Deny                     AZ     Arizona         Maricopa      Phoenix           11/10/2010     10/05/2010            25
+   13  2011020200100  MIA           Miami Intl           Property Damage                          Checked Baggage  -                    Settle                   FL     Florida         Miami-Dade    Miami             02/02/2011     01/18/2011           180
+   14  2012030300111  IAH           George Bush Intl     Passanger Property Loss                  Checked Baggage  Bags                 Approve in Full          TX     Texas           Harris        Houston           03/03/2012     02/18/2012            90
+   15  2013040400122  LAS           McCarran Intl        Property Damage                          Checkpoint       Electronics          Deny                     NV     Nevada          Clark         Las Vegas         04/04/2013     04/01/2013           540
+   16  2014050500133  MSP           Minneapolis-St Paul  Passanger Property Loss                  Checked Baggage  -                    Settle                   MN     Minnesota       Hennepin      Minneapolis       05/05/2014     04/20/2014           110
+   17  2015060600144  DTW           Detroit Metro        Property Damage                          Checked Baggage  Bags                 Approve in Full          MI     Michigan        Wayne         Detroit           06/06/2015     05/28/2015            65
+   18  2016070700155  PHL           Philadelphia Intl    Passanger Property Loss                  Checked Baggage  Jewelry and Watches  Deny                     PA     Pennsylvania    Philadelphia  Philadelphia      07/07/2016     06/30/2016           410
+   19  2017080800166  CLT           Charlotte Douglas    Property Damage                          Checkpoint       -                    Settle                   NC     North Carolina  Mecklenburg   Charlotte         08/08/2017     07/22/2017            95
+   20  2002010900105  LGA           LaGuardia            Passanger Property Loss                  Checked Baggage  Bags                 Approve in Full          NY     New York        Queens        New York          10/09/2002     09/11/2002            50
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: tsa.claims
+Observations:  20
+Variables:     14
+
+Variables (in creation order):
+
+  #  Variable       Type    Len  Format     Label
+---  -------------  ----  -----  ---------  -----
+  1  Claim_Number   Char     16             
+  2  Airport_Code   Char      4             
+  3  Airport_Name   Char     30             
+  4  Claim_Type     Char     45             
+  5  Claim_Site     Char     20             
+  6  Item_Category  Char     20             
+  7  Disposition    Char     30             
+  8  State          Char      2             
+  9  StateName      Char     20             
+ 10  County         Char     20             
+ 11  City           Char     20             
+ 12  Date_Received   Num      8  MMDDYY10.  
+ 13  Incident_Date   Num      8  MMDDYY10.  
+ 14  Close_Amount    Num      8             
+
+-------------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+Claim_Site         Frequency
+-----------------------------
+-                          1
+Checked Baggage           13
+Checkpoint                 5
+Motor Vehicle              1
+
+Disposition                Frequency
+-------------------------------------
+Approve in Full                    7
+Closed :Canceled                   1
+Deny                               6
+Settle                             5
+losed :Contractor Claim            1
+
+Claim_Type                                 Frequency
+-----------------------------------------------------
+-                                                  1
+Passanger Property Injur                           1
+Passanger Property Loss                            9
+Passanger Property Loss/Personal Injury            1
+Property Damage                                    7
+Property Damage/Personal Injury                    1
+
+Date_Received    Frequency
+---------------------------
+2002                     4
+2003                     2
+2004                     1
+2005                     1
+2006                     1
+2007                     1
+2008                     1
+2009                     1
+2010                     1
+2011                     1
+2012                     1
+2013                     1
+2014                     1
+2015                     1
+2016                     1
+2017                     1
+
+Incident_Date    Frequency
+---------------------------
+2002                     4
+2003                     1
+2004                     1
+2005                     1
+2006                     1
+2007                     1
+2008                     1
+2009                     1
+2010                     1
+2011                     1
+2012                     1
+2013                     1
+2014                     1
+2015                     1
+2016                     1
+2017                     1
+                                                   The FREQ Procedure
+
+Claim Site         Frequency
+-----------------------------
+Checked Baggage           12
+Checkpoint                 5
+Motor Vehicle              1
+unknown                    1
+
+Disposition                Frequency
+-------------------------------------
+Approve in Full                    6
+Deny                               6
+Settle                             5
+Closed:Canceled                    1
+Closed:Contractor Claim            1
+
+Claim Type                  Frequency
+--------------------------------------
+Passanger Property Loss             9
+Property Damage                     8
+Passanger Property Injur            1
+unknown                             1
+
+Date Issues     Frequency
+--------------------------
+Needs Review            1
+                                                   The FREQ Procedure
+
+Date Issues     Frequency
+--------------------------
+Needs Review            1
+                                                   The FREQ Procedure
+
+Incident Date    Frequency
+---------------------------
+2002                     3
+2003                     1
+2004                     1
+2005                     1
+2006                     1
+2007                     1
+2008                     1
+2009                     1
+2010                     1
+2011                     1
+2012                     1
+2013                     1
+2014                     1
+2015                     1
+2016                     1
+2017                     1
+                                                   The FREQ Procedure
+
+Claim Type                 Frequency
+-------------------------------------
+Passanger Property Loss            2
+
+Claim Site         Frequency
+-----------------------------
+Checked Baggage            2
+
+Disposition                Frequency
+-------------------------------------
+Approve in Full                    1
+Closed:Contractor Claim            1
+                                                  The MEANS Procedure
+
+ Variable      Label                  Mean     Minimum     Maximum            Sum
+ --------------------------------------------------------------------------------
+ Close_Amount  Close Amount         725.00      450.00      999.99        1449.99
+ --------------------------------------------------------------------------------
+
