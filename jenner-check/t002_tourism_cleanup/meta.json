@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_tourism_cleanup",
+  "source_file": "Tourism SAS/Program.sas",
+  "source_blob_sha": "6e941cae78acf306c711829fe64684d054edb62c",
+  "source_commit": "48978e73942b0622e722a1bddab74ed052aa2f35",
+  "notes": "World Bank/UNWTO-style tourism dataset cleanup + country/continent merge. Original reads data.Tourism and data.country_info from a SAS Studio /folders/myfolders libname; replaced with two inline DATA steps built from the real column layout of the repo's tourism.sas7bdat (A / Country / Series / year columns, one header row per country followed by an Inbound/Outbound block of series rows) and country_info.sas7bdat (Continent / Country), inspected read-only to get the schema right. Every DATA/PROC step's logic (retained Country_Name/Tourism_Type carry-forward, unit conversion by Coversion_Type suffix, country_info sort + merge into final_tourism/NoCountryFound) is unchanged. Note: outpath.final_tourism and outpath.NoCountryFound come out 0 rows on this mock data, same as they do on the repo's own committed final_tourism.sas7bdat/nocountryfound.sas7bdat (verified by inspecting those files) -- this is the original script's own merge-by-variable-length behavior, not a Jenner issue, so it was kept as-is rather than 'fixed' in the bundle."
+}

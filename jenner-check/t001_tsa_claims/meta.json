@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_tsa_claims",
+  "source_file": "TSA Claims SAS/SASProject.sas",
+  "source_blob_sha": "ade70144befd916742fae56df14703eb3e1f08bc",
+  "source_commit": "48978e73942b0622e722a1bddab74ed052aa2f35",
+  "notes": "TSA airport-claims cleanup/exploration script. Original PROC IMPORTs a CSV from a SAS Studio /folders/myfolders path into libname tsa; replaced with an inline DATA step (DATALINES, pipe-delimited) carrying the same 14 columns plus a deliberate duplicate row so PROC SORT NODUPRECS has something to remove. Dropped the ODS PDF/proclabel wrapper (output is captured directly) and fixed a missing semicolon on the original's `format ... year4.` line. Every DATA/PROC step's logic (dedup, disposition/claim-type/site cleanup, Date_Issues derivation, state-level FREQ/MEANS) is unchanged."
+}

@@ -1,0 +1,24 @@
+
+  Obs  Country_Name      Tourism_type  Series  _2013          Y2014                                      Category
+-----  ------------  ----------------  ------  -----  -------------  --------------------------------------------
+    1  AFGHANISTAN   inbound tourism           ..                 .  Arrivals
+    2  AFGHANISTAN   inbound tourism   IMF     ..        91,000,000  Tourism expenditure in the country  -USD
+    3  AFGHANISTAN   inbound tourism   IMF     ..        82,000,000  Travel  -USD
+    4  AFGHANISTAN   inbound tourism   IMF     ..         9,000,000  Passenger transport  -USD
+    5  AFGHANISTAN   outbound tourism          ..                 .  Departures
+    6  AFGHANISTAN   outbound tourism  IMF     ..       122,000,000  Tourism expenditure in other countries  -USD
+    7  AFGHANISTAN   outbound tourism  IMF     ..       111,000,000  Travel  -USD
+    8  AFGHANISTAN   outbound tourism  IMF     ..        11,000,000  Passenger transport  -USD
+    9  ALBANIA       inbound tourism   VF      ..         3,673,000  Arrivals
+   10  ALBANIA       inbound tourism   IMF     ..     1,849,000,000  Tourism expenditure in the country  -USD
+   11  ALBANIA       inbound tourism   IMF     ..     1,700,000,000  Travel  -USD
+   12  ALBANIA       inbound tourism   IMF     ..       149,000,000  Passenger transport  -USD
+   13  ALBANIA       outbound tourism  VF      ..         4,146,000  Departures
+   14  ALBANIA       outbound tourism  IMF     ..     1,689,000,000  Tourism expenditure in other countries  -USD
+   15  ALBANIA       outbound tourism  IMF     ..     1,590,000,000  Travel  -USD
+   16  ALBANIA       outbound tourism  IMF     ..        99,000,000  Passenger transport  -USD
+
+No observations in dataset.
+
+No observations in dataset.
+
